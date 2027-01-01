@@ -16,7 +16,6 @@
 <p align="center">
   <a href="#get-started">Get started</a> ·
   <a href="#copy-files">Transfers</a> ·
-  <a href="#build-a-macos-dmg">Build for macOS</a> ·
   <a href="tools/README.md">ADB setup</a> ·
   <a href="docs/development.md">Development</a>
 </p>
@@ -36,7 +35,18 @@ You’ll need Python 3.11 or later, Android SDK Platform-Tools for your computer
 
 1. Download or clone this repository and open a terminal in the folder containing `app.py`.
 2. [Install ADB in the tools folder](tools/README.md). The app looks for `tools/adb` on macOS and Linux or `tools/adb.exe` on Windows.
-3. Connect your Android device with a USB data cable. Enable [USB debugging](https://developer.android.com/tools/adb#Enabling) in Developer options. Unlock the phone and approve the prompt only for a computer you trust.
+3. Enable **Developer options** and **USB debugging** on your Android device.
+
+   - Open **Settings → About phone → Build number**.
+   - Tap **Build number** seven times to enable Developer options.
+   - Return to Settings and search for **Developer options**.
+   - Enable **USB debugging** and confirm when prompted.
+
+   ![Enable USB debugging on Android](docs/images/usb-debugging.png)
+
+   > **Note:** On Samsung devices, navigate to Settings → About phone → Software information → Build number.
+
+   Connect your Android device using a USB data cable and authorize USB debugging only for a computer you trust.
 4. Run the commands for your platform.
 
 ### macOS or Linux
