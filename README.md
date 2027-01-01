@@ -19,6 +19,7 @@
   <img alt="SHA-256 verification" src="https://img.shields.io/badge/Verification-SHA--256-52647D">
 </p>
 
+<!-- 
 <p align="center">
   <a href="https://github.com/hasrku/ADB-Studio/stargazers">
     <img alt="GitHub Stars" src="https://img.shields.io/github/stars/hasrku/ADB-Studio?style=social">
@@ -26,13 +27,12 @@
   <a href="https://github.com/hasrku/ADB-Studio/forks">
     <img alt="GitHub Forks" src="https://img.shields.io/github/forks/hasrku/ADB-Studio?style=social">
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <a href="#installation">Installation</a> ·
-  <a href="#android-setup">Android setup</a> ·
-  <a href="#copy-files">Transfers</a> ·
-  <a href="#run-from-source">Run from source</a> ·
+  <a href="#get-started">Get Started</a> ·
+  <a href="#transfers">Transfers</a> ·
   <a href="https://github.com/hasrku/ADB-Studio/releases">Releases</a> ·
   <a href="docs/development.md">Development</a> ·
   <a href="https://github.com/hasrku/ADB-Studio/issues">Report an issue</a>
@@ -73,8 +73,6 @@ You’ll need Python 3.11 or later, Android SDK Platform-Tools for your computer
 
    ![Enable USB debugging on Android](docs/images/usb-debugging.png)
 
-   > **Note:** On Samsung devices, navigate to Settings → About phone → Software information → Build number.
-
    Connect your Android device using a USB data cable and authorize USB debugging only for a computer you trust.
 4. Run the commands for your platform.
 
@@ -96,7 +94,7 @@ py -3.12 -m venv .venv
 
 If more than one device is connected, select the intended phone under **Devices**. Android shell support for `stat`, `realpath`, `sha256sum` and `mv -nT` is required. Access depends on the storage locations Android exposes to ADB.
 
-## Copy files
+## Transfers
 
 Open the destination folder in one pane. Select files in the other pane and drag them across, or use **Copy** and **Paste**. Folder transfers include hidden files even when the browser hides them.
 
