@@ -7,17 +7,35 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/hasrku/ADB-Studio/releases/latest">
+    <img alt="Latest Release" src="https://img.shields.io/github/v/release/hasrku/ADB-Studio?label=Release&color=26A66C">
+  </a>
+  <a href="https://github.com/hasrku/ADB-Studio/releases">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/hasrku/ADB-Studio/total?label=Downloads&color=2476DF">
+  </a>
   <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-2476DF">
-  <img alt="PySide6 Essentials 6.12.1" src="https://img.shields.io/badge/PySide6-6.12.1-26A66C">
+  <img alt="PySide6" src="https://img.shields.io/badge/PySide6-6.12.1-26A66C">
   <img alt="Android Debug Bridge" src="https://img.shields.io/badge/Android-ADB-008AA8">
   <img alt="SHA-256 verification" src="https://img.shields.io/badge/Verification-SHA--256-52647D">
 </p>
 
 <p align="center">
-  <a href="#get-started">Get started</a> ·
+  <a href="https://github.com/hasrku/ADB-Studio/stargazers">
+    <img alt="GitHub Stars" src="https://img.shields.io/github/stars/hasrku/ADB-Studio?style=social">
+  </a>
+  <a href="https://github.com/hasrku/ADB-Studio/forks">
+    <img alt="GitHub Forks" src="https://img.shields.io/github/forks/hasrku/ADB-Studio?style=social">
+  </a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#android-setup">Android setup</a> ·
   <a href="#copy-files">Transfers</a> ·
-  <a href="tools/README.md">ADB setup</a> ·
-  <a href="docs/development.md">Development</a>
+  <a href="#run-from-source">Run from source</a> ·
+  <a href="https://github.com/hasrku/ADB-Studio/releases">Releases</a> ·
+  <a href="docs/development.md">Development</a> ·
+  <a href="https://github.com/hasrku/ADB-Studio/issues">Report an issue</a>
 </p>
 
 ![ADB Studio showing local files on the left and Android storage on the right](docs/images/browser.png)
@@ -28,6 +46,17 @@ ADB Studio is a desktop file manager for Android. Open a folder on each side, se
 - **Resolve duplicates** individually or apply one choice to every remaining conflict.
 - **Follow the queue** with transfer speed, elapsed time and estimated time remaining.
 - **Verify file contents** with size and SHA-256 checks during staging.
+
+## Installation
+
+Download the latest available build for your operating system.
+
+| Platform | Architecture | Download |
+| --- | --- | --- |
+| macOS | Apple Silicon (ARM64) | [Download DMG](https://github.com/hasrku/ADB-Studio/releases/latest/download/ADB-Studio-arm64.dmg) |
+
+[View all releases](https://github.com/hasrku/ADB-Studio/releases) · [Release notes](https://github.com/hasrku/ADB-Studio/releases/latest)
+
 
 ## Get started
 
