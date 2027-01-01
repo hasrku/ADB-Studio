@@ -1,8 +1,34 @@
-# ADB Studio
+<h1 align="center">
+  <img src="assets/banner.svg" width="480" alt="ADB Studio">
+</h1>
 
-Browse your computer and Android device side by side. Drag files between panes, choose how to handle duplicate names, and follow each transfer from the desktop.
+<p align="center">
+  <strong>Browse your computer and Android device side by side. Drag files in either direction.</strong>
+</p>
+
+<p align="center">
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-2476DF">
+  <img alt="PySide6 Essentials 6.12.1" src="https://img.shields.io/badge/PySide6-6.12.1-26A66C">
+  <img alt="Android Debug Bridge" src="https://img.shields.io/badge/Android-ADB-008AA8">
+  <img alt="SHA-256 verification" src="https://img.shields.io/badge/Verification-SHA--256-52647D">
+</p>
+
+<p align="center">
+  <a href="#get-started">Get started</a> ·
+  <a href="#copy-files">Transfers</a> ·
+  <a href="#build-a-macos-dmg">Build for macOS</a> ·
+  <a href="tools/README.md">ADB setup</a> ·
+  <a href="docs/development.md">Development</a>
+</p>
 
 ![ADB Studio showing local files on the left and Android storage on the right](docs/images/browser.png)
+
+ADB Studio is a desktop file manager for Android. Open a folder on each side, search for what you need, then copy a single video or an entire directory over USB.
+
+- **Merge folders** without removing files that exist only at the destination.
+- **Resolve duplicates** individually or apply one choice to every remaining conflict.
+- **Follow the queue** with transfer speed, elapsed time and estimated time remaining.
+- **Verify file contents** with size and SHA-256 checks during staging.
 
 ## Get started
 
